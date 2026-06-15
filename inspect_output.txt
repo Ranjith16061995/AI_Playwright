@@ -1,0 +1,117 @@
+{
+  "title": "LoginPage Practise | Rahul Shetty Academy",
+  "url": "https://rahulshettyacademy.com/loginpagePractise/",
+  "inputs": [
+    {
+      "type": "text",
+      "name": "username",
+      "id": "username",
+      "placeholder": "",
+      "value": "",
+      "outerHTML": "<input type=\"text\" name=\"username\" id=\"username\" class=\"form-control\">"
+    },
+    {
+      "type": "password",
+      "name": "password",
+      "id": "password",
+      "placeholder": "",
+      "value": "",
+      "outerHTML": "<input type=\"password\" name=\"password\" id=\"password\" class=\"form-control\">"
+    },
+    {
+      "type": "radio",
+      "name": "radio",
+      "id": "usertype",
+      "placeholder": "",
+      "value": "admin",
+      "outerHTML": "<input type=\"radio\" value=\"admin\" id=\"usertype\" checked=\"checked\" name=\"radio\">"
+    },
+    {
+      "type": "radio",
+      "name": "radio",
+      "id": "usertype",
+      "placeholder": "",
+      "value": "user",
+      "outerHTML": "<input type=\"radio\" value=\"user\" id=\"usertype\" name=\"radio\">"
+    },
+    {
+      "type": "checkbox",
+      "name": "terms",
+      "id": "terms",
+      "placeholder": "",
+      "value": "on",
+      "outerHTML": "<input id=\"terms\" name=\"terms\" type=\"checkbox\">"
+    },
+    {
+      "type": "submit",
+      "name": "signin",
+      "id": "signInBtn",
+      "placeholder": "",
+      "value": "Sign In",
+      "outerHTML": "<input id=\"signInBtn\" type=\"submit\" name=\"signin\" class=\"btn btn-info btn-md\" value=\"Sign In\">"
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Cancel",
+      "id": "cancelBtn",
+      "className": "btn btn-secondary",
+      "type": "button",
+      "outerHTML": "<button type=\"button\" id=\"cancelBtn\" class=\"btn btn-secondary\" data-dismiss=\"modal\">Cancel</button>"
+    },
+    {
+      "text": "Okay",
+      "id": "okayBtn",
+      "className": "btn btn-success",
+      "type": "button",
+      "outerHTML": "<button type=\"button\" id=\"okayBtn\" class=\"btn btn-success\" autofocus=\"\">Okay</button>"
+    }
+  ],
+  "selects": [
+    {
+      "name": "",
+      "id": "",
+      "options": [
+        {
+          "value": "stud",
+          "text": "Student"
+        },
+        {
+          "value": "teach",
+          "text": "Teacher"
+        },
+        {
+          "value": "consult",
+          "text": "Consultant"
+        }
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "text": "Username:",
+      "htmlFor": "username",
+      "outerHTML": "<label for=\"username\" class=\"text-white\">Username:</label>"
+    },
+    {
+      "text": "Password:",
+      "htmlFor": "password",
+      "outerHTML": "<label for=\"password\" class=\"text-white\">Password:</label>"
+    },
+    {
+      "text": "Admin",
+      "htmlFor": "",
+      "outerHTML": "<label class=\"customradio\"><span class=\"radiotextsty\">Admin</span>\n\t\t\t\t\t\t\t\t\t\t<input type=\"radio\" value=\"admin\" id=\"usertype\" checked=\"checked\" name=\"radio\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"checkmark\"></span>\n\t\t\t\t\t\t\t\t\t</label>"
+    },
+    {
+      "text": "User",
+      "htmlFor": "",
+      "outerHTML": "<label class=\"customradio\"><span class=\"radiotextsty\"> User</span>\n\t\t\t\t\t\t\t\t\t\t<input type=\"radio\" value=\"user\" id=\"usertype\" name=\"radio\">\n\t\t\t\t\t\t\t\t\t\t<span class=\"checkmark\"></span>\n\t\t\t\t\t\t\t\t\t</label>"
+    },
+    {
+      "text": "I Agree to the terms and\n\t\t\t\t\t\t\t\t\t\t\tconditions",
+      "htmlFor": "terms",
+      "outerHTML": "<label for=\"terms\" class=\"text-info\">\n\t\t\t\t\t\t\t\t\t<span>\n\t\t\t\t\t\t\t\t\t\t<input id=\"terms\" name=\"terms\" type=\"checkbox\">\n\t\t\t\t\t\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t<span class=\"text-white termsText\">I Agree to the <a href=\"#\">terms and\n\t\t\t\t\t\t\t\t\t\t\tconditions</a></span>\n\t\t\t\t\t\t\t\t</label>"
+    }
+  ]
+}
